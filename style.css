@@ -1,0 +1,84 @@
+/* تنسيق الصفحة بالكامل */
+body {
+    font-family: Arial;
+    background-color: #f5eee6;
+    color: #4b3025;
+    margin: 0;
+    text-align: center;
+}
+
+/* رأس الصفحة */
+header {
+    background-color: #6b422e;
+    color: white;
+    padding: 25px;
+}
+
+/* شريط التنقل */
+nav {
+    background-color: #d6b99b;
+    padding: 15px;
+}
+
+/* روابط التنقل */
+nav a {
+    color: #4b3025;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* المحتوى الرئيسي */
+main {
+    padding: 30px;
+}
+
+/* قسم المنتجات */
+.movies {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* بطاقات المنتجات */
+.movie {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* النماذج */
+form {
+    background-color: white;
+    padding: 25px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* خانات الإدخال */
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+/* الأزرار */
+button {
+    background-color: #6b422e;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* أسفل الصفحة */
+footer {
+    background-color: #6b422e;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
